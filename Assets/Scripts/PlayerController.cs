@@ -11,7 +11,6 @@ using NUnit.Framework.Interfaces;
 public class PlayerController : MonoBehaviour
 {
     [SerializeField] private TMP_Text WinText;
-
     [SerializeField] private GameController GameControll;
     PlayerInput playerInput;
     SpriteRenderer sr;
